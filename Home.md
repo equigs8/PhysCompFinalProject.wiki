@@ -104,9 +104,9 @@ Color assignments
 |SDD/MISO|No Pin |
 |LED | RED|
 |SCK | YELLOW |
-|SDI/MOSI | |
-|DC/RS | |
-|Reset | |
+|SDI/MOSI |WHITE|
+|DC/RS |GREEN|
+|Reset |BLACK|
 |CS | BLUE |
 |GND | BLACK|
 |VCC| RED |
