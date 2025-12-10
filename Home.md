@@ -92,3 +92,21 @@ The project utilizes the following Arduino libraries for display and SPI communi
 
 ### PCB
 * [Githhub| espressif Kicad library](https://github.com/espressif/kicad-libraries?tab=readme-ov-file)
+
+
+## Hardware
+### Display pins cable "ribbin"
+Length = 80 mm
+
+Color assignments
+|Pin Name|Wire Color|
+|--------|----------|
+|SDD/MISO|No Pin |
+|LED | RED|
+|SCK | YELLOW |
+|SDI/MOSI | |
+|DC/RS | |
+|Reset | |
+|CS | BLUE |
+|GND | BLACK|
+|VCC| RED |
